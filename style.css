@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #ffffff;
+  transition: background-color 0.3s;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+input[type="color"] {
+  width: 100px;
+  height: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+#colorCode {
+  margin-top: 20px;
+  font-size: 18px;
+}
